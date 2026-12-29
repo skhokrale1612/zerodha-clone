@@ -1,15 +1,16 @@
 import React from "react";
+import { Link} from "react-router-dom";
 
 function Navbar() {
   return (
-    <div className="container">
-      <nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <div className="container p-1">
+      <nav class="navbar navbar-expand-lg border-bottom" style={{backgroundColor: "#fff"}}>
         <div class="container">
-          <a class="navbar-brand" href="#">
+          <Link class="navbar-brand" to="/">
             <img src="media/images/images/logo.svg" 
                 alt="logo"
                 style={{ width:"25%"}}/>
-          </a>
+          </Link>
           <button
             class="navbar-toggler"
             type="button"
@@ -22,31 +23,31 @@ function Navbar() {
             <span class="navbar-toggler-icon"></span>
           </button>
           <div class="collapse navbar-collapse" id="navbarSupportedContent">
-            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <ul class="navbar-nav mb-lg-0">
               <li class="nav-item">
-                <a class="nav-link active" aria-current="page" href="#">
+                <Link class="nav-link active" aria-current="page" to="/signup">
                   Signup
-                </a>
+                </Link>
               </li>
               <li class="nav-item">
-                <a class="nav-link active" href="#">
+                <Link class="nav-link active" aria-current="page" to="/about">
                   About
-                </a>
+                </Link>
               </li>
               <li class="nav-item">
-                <a class="nav-link active" aria-current="page" href="#">
+                <Link class="nav-link active" aria-current="page" to="/product">
                   Product
-                </a>
+                </Link>
               </li>
-              <li class="nav-item active">
-                <a class="nav-link" href="#">
+              <li class="nav-item ">
+                <Link class="nav-link active" aria-current="page" to="/pricing">
                   Pricing
-                </a>
+                </Link>
               </li>
-              <li class="nav-item active">
-                <a class="nav-link" href="#">
+              <li class="nav-item ">
+                <Link class="nav-link active" aria-current="page" to="/support">
                   Support
-                </a>
+                </Link>
               </li>
               
             </ul>

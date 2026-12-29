@@ -2,7 +2,7 @@ import React from 'react';
 
 function LeftSection() {
     return ( 
-        <H1>LeftSection</H1>
+        <h1>LeftSection</h1>
      );
 }
 

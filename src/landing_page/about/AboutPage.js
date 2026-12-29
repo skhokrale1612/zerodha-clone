@@ -1,7 +1,13 @@
 import React from 'react';
+import Hero from './Hero';
+
  function AboutPage() {
     return ( 
-        <h1>AboutPage</h1>
+        <>
+        
+        <Hero/>
+        <h1>Team</h1>
+        </>
      );
  }
  
